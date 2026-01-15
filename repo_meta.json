@@ -1,0 +1,7 @@
+{
+  "name": "convenient-audio-controls-chatgpt",
+  "description": "Chrome extension adding full audio control bar to ChatGPT with play/pause and progress tracking",
+  "topics": ["chrome-extension", "chatgpt", "audio", "javascript", "browser-extension"],
+  "private": false,
+  "homepage": "https://ckrest.dev/projects/convenient-audio-controls-chatgpt/"
+}
